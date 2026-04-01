@@ -1,0 +1,20 @@
+<template>
+    <lightning-card title="Full Name">
+        <lightning-input name="firstname" label="First Name" onchange={handleChange}>
+        </lightning-input>
+        <lightning-input name="lastname" label="Last Name" onchange={handleChange}>
+        </lightning-input>
+    </lightning-card>
+
+    <lightning-card title="Updated Changed value">
+        <h1>
+            Updated first name : <b>{fullName.firstName}</b>
+        </h1>
+        <h1>
+            Updated last name  : <b>{fullName.lastName}</b>
+        </h1>
+
+    </lightning-card>
+
+
+</template>
